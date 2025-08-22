@@ -1,0 +1,23 @@
+cat_idx,cat_code,cat_desc,cat_indent
+1,TOTAL,Total for All NAICS,0
+2,NAICS11,Agriculture,1
+3,NAICS21,Mining,1
+4,NAICS22,Utilities,1
+5,NAICS23,Construction,1
+6,NAICSMNF,Manufacturing,1
+7,NAICS42,Wholesale Trade,1
+8,NAICSRET,Retail Trade,1
+9,NAICSTW,Transportation and Warehousing,1
+10,NAICS51,Information,1
+11,NAICS52,Finance and Insurance,1
+12,NAICS53,Real Estate,1
+13,NAICS54,Professional Services,1
+14,NAICS55,Management of Companies,1
+15,NAICS56,Administrative and Support,1
+16,NAICS61,Educational Services,1
+17,NAICS62,Health Care and Social Assistance,1
+18,NAICS71,Arts and Entertainment,1
+19,NAICS72,Accommodation and Food Services,1
+20,NAICS81,Other Services,1
+21,NAICS92,Public Administration,1
+22,NONAICS,No NAICS Assigned,1

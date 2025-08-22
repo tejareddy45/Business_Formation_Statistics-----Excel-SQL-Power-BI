@@ -1,0 +1,13 @@
+dt_idx,dt_code,dt_desc,dt_unit
+1,BA_BA,Business Applications,UNITS
+2,BA_CBA,Business Applications from Corporations,UNITS
+3,BA_HBA,High-Propensity Business Applications,UNITS
+4,BA_WBA,Business Applications with Planned Wages,UNITS
+5,BF_BF4Q,Business Formations within Four Quarters,UNITS
+6,BF_BF8Q,Business Formations within Eight Quarters,UNITS
+7,BF_PBF4Q,Projected Business Formations within Four Quarters,UNITS
+8,BF_PBF8Q,Projected Business Formations within Eight Quarters,UNITS
+9,BF_SBF4Q,Spliced Business Formations within Four Quarters,UNITS
+10,BF_SBF8Q,Spliced Business Formations within Eight Quarters,UNITS
+11,BF_DUR4Q,Average Duration (in Quarters) from Business Application to Formation within Four Quarters,UNITS
+12,BF_DUR8Q,Average Duration (in Quarters) from Business Application to Formation within Eight Quarters,UNITS
